@@ -1,14 +1,14 @@
-# Welcome to the Lapur wiki!
+# Welcome to the Lapur Insights !
 
 ## Introduction
 
-Lapur is data collection and analytic tool built to profile, track and learn better farm production in the agribusiness value chain.
+Lapur Insights is data collection and analytic tool built to profile, track and learn better farm production in the agribusiness value chain.
 
-The agribusiness value chain is a lucrative industry that has potential to transform the lives of farmers and improve food security. However, one of the biggest challenges facing agribusiness is the lack of accurate data about farmers, which makes it difficult foe companies to understand their needs and develop effective solutions. Lapur is a technological solution to this problem that creates an agribusiness that focuses on farmer profiling, grouping, and membership tracking.
+The agribusiness value chain is a lucrative industry that has potential to transform the lives of farmers and improve food security. However, one of the biggest challenges facing agribusiness is the lack of accurate data about farmers, which makes it difficult foe companies to understand their needs and develop effective solutions. Lapur Insights is a technological solution to this problem that creates an agribusiness that focuses on farmer profiling, grouping, and membership tracking.
 
 Value proposition:
 
-Lapur as a business will focus on three key areas
+Lapur Insights as a business will focus on three key areas
 
 1. Farmer Profiling: We will use technology and data analysis to create accurate profiles of farmers in the areas we operate. This will include information about their farming practices, yields, income, and other relevant data points. By profiling farmers, we can better understand their needs and provide them with tailored solutions.
 
