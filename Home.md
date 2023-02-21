@@ -1,4 +1,4 @@
-# Welcome to the lapur wiki!
+# Welcome to the Lapur wiki!
 
 ## Introduction
 
@@ -25,6 +25,15 @@ Our agribusiness will generate revenue through the following streams
 2. Commission on sales: We will earn a commission on the sale of agricultural products that we help farmers to produce and market.
 
 3. Data analytics: We will sell anonymized data about farmers to third-party companies who are interested in understanding the agricultural sector.
+
+
+## Key benefits to stakeholders
+
+1. Client-led extension services: This is a type of service where extension service providers routinely adopt a mindset of listening carefully to the demands/needs of beneficiaries as a basis for any interventions. Commercial agriculture: Production of crops, livestock, fish, apiculture and sericulture products primarily for sale.
+
+2. Farmer Empowerment: Building the capacity of individual farmers and farmer institutions to have greater access and control over structures and processes that transform their resources and assets into outcomes that they desire to achieve their goals. Extension Worker: Personnel employed by agricultural extension service provider organizations (Government and NSAs) deployed to work directly with beneficiaries. Such personnel can be from a range of disciplines including agriculture, agricultural engineering, nutrition, agribusiness and related areas.
+
+3. Agricultural extension approach: The overall arrangement set up by the agricultural extension service provider to achieve the set objectives. It includes elements such as guiding principles, extension methods, structures/institutions for organizing target beneficiaries to access services, monitoring and evaluation. Extension methods: These refer to the processes and tools used to facilitate learning and/or access to information, technologies and other services by beneficiaries.
 
 
 
