@@ -1,8 +1,8 @@
 # Tech Stack
 
 ## Back End
->.Net Core 3 +
-
+>ASP.Net Core 3 +
+The backend is built using ASP.NET Core MVC 
 >Entity Core 
 
 > SQL Database
